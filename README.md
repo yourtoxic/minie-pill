@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="logo/minie-pill.webp" alt="Butu Logo" width="180" />
+  <img src="logo/minie-pill.webp" alt="Butu Logo" />
  
   # Minie-Pill
   
